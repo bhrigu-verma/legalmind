@@ -1,0 +1,3634 @@
+[
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Input Output",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=250",
+    "articleUrl": "https://takeuforward.org/c/c-basic-input-output/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Cpp Basics",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=2415",
+    "articleUrl": "https://takeuforward.org/data-structure/what-are-arrays-strings"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "If ElseIf",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=1259",
+    "articleUrl": "https://takeuforward.org/if-else/if-else-statements/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Switch Case",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4",
+    "articleUrl": "https://takeuforward.org/switch-case/switch-case-statements/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "What are arrays, strings?",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=2415",
+    "articleUrl": "https://takeuforward.org/data-structure/what-are-arrays-strings"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "For loops",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=3096",
+    "articleUrl": "https://takeuforward.org/for-loop/understanding-for-loop/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "While loops",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=3459",
+    "articleUrl": "https://takeuforward.org/while-loop/while-loops-in-programming/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Functions (Pass by Reference and Value)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/EAR7De6Goz4?t=3677",
+    "articleUrl": "https://takeuforward.org/data-structure/functions-pass-by-reference-and-value"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Theory with examples",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/FPu9Uld7W-E",
+    "articleUrl": "https://takeuforward.org/time-complexity/time-and-space-complexity-strivers-a2z-dsa-course/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Easy and Medium",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=tNm_NNSB3_w&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&index=3",
+    "articleUrl": "https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "STL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=RRVYpIET_RU",
+    "articleUrl": "https://takeuforward.org/c/c-stl-tutorial-most-frequent-used-stl-containers/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Java Collections",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/java-collections"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Count all Digits of a Number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/1xNbjMdbjug",
+    "articleUrl": "https://takeuforward.org/data-structure/count-digits-in-a-number/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Reverse a number",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=930",
+    "articleUrl": "https://takeuforward.org/maths/reverse-digits-of-a-number"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Palindrome Number",
+    "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=1230",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-a-number-is-palindrome-or-not/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "GCD of Two Numbers",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=2684",
+    "articleUrl": "https://takeuforward.org/data-structure/find-gcd-of-two-numbers/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Check if the Number is Armstrong",
+    "leetcodeUrl": "https://leetcode.com/problems/armstrong-number/",
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=1418",
+    "articleUrl": "https://takeuforward.org/maths/check-if-a-number-is-armstrong-number-or-not/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Print all Divisors",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=1580",
+    "articleUrl": "https://takeuforward.org/data-structure/print-all-divisors-of-a-given-number/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Check for Prime Number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=2381",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-a-number-is-prime-or-not/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Understand recursion by print something N times",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=yVdKa8dnKiE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9",
+    "articleUrl": "https://takeuforward.org/recursion/introduction-to-recursion-understand-recursion-by-printing-something-n-times/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Print name N times using recursion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=un6PLygfXrA&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=2",
+    "articleUrl": "https://takeuforward.org/recursion/print-name-n-times-using-recursion/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Print 1 to N using Recursion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=un6PLygfXrA&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=2",
+    "articleUrl": "https://takeuforward.org/recursion/print-1-to-n-using-recursion/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Print N to 1 using Recursion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=un6PLygfXrA&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=2",
+    "articleUrl": "https://takeuforward.org/recursion/print-n-to-1-using-recursion/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Sum of First N Numbers",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=69ZCDFy-OUo&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=3",
+    "articleUrl": "https://takeuforward.org/data-structure/sum-of-first-n-natural-numbers/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Factorial of a given number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=69ZCDFy-OUo&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=3",
+    "articleUrl": "https://takeuforward.org/data-structure/factorial-of-a-number-iterative-and-recursive"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Reverse an array",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=twuC1F6gLI8&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=4",
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-a-given-array/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Check if String is Palindrome or Not",
+    "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+    "videoUrl": "https://www.youtube.com/watch?v=twuC1F6gLI8&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=4",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-the-given-string-is-palindrome-or-not/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Fibonacci Number",
+    "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+    "videoUrl": "https://www.youtube.com/watch?v=kvRjNm4rVBE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=5",
+    "articleUrl": "https://takeuforward.org/arrays/print-fibonacci-series-up-to-nth-term/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Basic Hashing",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=KEs5UyBJ39g",
+    "articleUrl": "https://takeuforward.org/hashing/hashing-maps-time-complexity-collisions-division-rule-of-hashing-strivers-a2z-dsa-course/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Counting Frequencies of Array Elements",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/count-frequency-of-each-element-in-the-array/"
+  },
+  {
+    "topic": "Learn the basics",
+    "subTopic": "Learn the basics",
+    "problemName": "Highest Occurring Element in an Array",
+    "leetcodeUrl": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/arrays/find-the-highest-lowest-frequency-element/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Selection Sort",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/HGk_ypEuS24?t=167",
+    "articleUrl": "https://takeuforward.org/sorting/selection-sort-algorithm/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Bubble Sort",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/HGk_ypEuS24?t=1061",
+    "articleUrl": "https://takeuforward.org/data-structure/bubble-sort-algorithm/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Insertion Sorting",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/HGk_ypEuS24?t=1900",
+    "articleUrl": "https://takeuforward.org/data-structure/insertion-sort-algorithm/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Merge Sorting",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/ogjf7ORKfd8",
+    "articleUrl": "https://takeuforward.org/data-structure/merge-sort-algorithm/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Recursive Bubble Sort",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/arrays/recursive-bubble-sort-algorithm/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Recursive Insertion Sort",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/arrays/recursive-insertion-sort-algorithm/"
+  },
+  {
+    "topic": "Learn Important Sorting Techniques",
+    "subTopic": "Learn Important Sorting Techniques",
+    "problemName": "Quick Sorting",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/WIrA4YexLRQ",
+    "articleUrl": "https://takeuforward.org/data-structure/quick-sort-algorithm/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Largest Element",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/37E9ckMDdTk?t=526",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-largest-element-in-an-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Second Largest Element",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/37E9ckMDdTk?t=810",
+    "articleUrl": "https://takeuforward.org/data-structure/find-second-smallest-and-second-largest-element-in-an-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Check if the Array is Sorted II",
+    "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/#:~:text=Input%3A%20nums%20%3D%20%5B2%2C,no%20rotation)%20to%20make%20nums.",
+    "videoUrl": "https://youtu.be/37E9ckMDdTk?t=17224",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-an-array-is-sorted/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Remove duplicates from Sorted array",
+    "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/#:~:text=Input%3A%20nums%20%3D%20%5B0%2C,%2C%203%2C%20and%204%20respectively.",
+    "videoUrl": "https://youtu.be/37E9ckMDdTk?t=1887",
+    "articleUrl": "https://takeuforward.org/data-structure/remove-duplicates-in-place-from-sorted-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Left Rotate Array by One",
+    "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+    "videoUrl": "https://youtu.be/wvcQg43_V8U?t=61",
+    "articleUrl": "https://takeuforward.org/data-structure/left-rotate-the-array-by-one/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Left Rotate Array by K Places",
+    "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+    "videoUrl": "https://youtu.be/wvcQg43_V8U?t=485",
+    "articleUrl": "https://takeuforward.org/data-structure/rotate-array-by-k-elements/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Move Zeros to End",
+    "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+    "videoUrl": "https://youtu.be/wvcQg43_V8U?t=1633",
+    "articleUrl": "https://takeuforward.org/data-structure/move-all-zeros-to-the-end-of-the-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Linear Search",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/wvcQg43_V8U?t=2465",
+    "articleUrl": "https://takeuforward.org/data-structure/linear-search-in-c/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Union of two sorted arrays",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/wvcQg43_V8U?t=2584",
+    "articleUrl": "https://takeuforward.org/data-structure/union-of-two-sorted-arrays/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Find missing number",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/find-the-missing-number/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/find-missing-number?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Maximum Consecutive Ones",
+    "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+    "videoUrl": "https://youtu.be/bYWLJb3vCWY?t=1124",
+    "articleUrl": "https://takeuforward.org/data-structure/count-maximum-consecutive-ones-in-the-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Find the number that appears once, and other numbers twice.",
+    "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+    "videoUrl": "https://youtu.be/bYWLJb3vCWY?t=1369",
+    "articleUrl": "https://takeuforward.org/arrays/find-the-number-that-appears-once-and-the-other-numbers-twice/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Longest subarray with given sum K(positives)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=frf7qxiN2qU&feature=youtu.be",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-subarray-with-given-sum-k/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Longest subarray with sum K",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/frf7qxiN2qU",
+    "articleUrl": "https://takeuforward.org/data-structure/length-of-the-longest-subarray-with-zero-sum/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Two Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+    "videoUrl": "https://youtu.be/UXDSeD9mN-k",
+    "articleUrl": "https://takeuforward.org/data-structure/two-sum-check-if-a-pair-with-given-sum-exists-in-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Sort an array of 0's 1's and 2's",
+    "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+    "videoUrl": "https://youtu.be/tp8JIuCXBaU",
+    "articleUrl": "https://takeuforward.org/data-structure/sort-an-array-of-0s-1s-and-2s/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Majority Element-I",
+    "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+    "videoUrl": "https://youtu.be/nP_ns3uSh80",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-majority-element-that-occurs-more-than-n-2-times/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Kadane's Algorithm, maximum subarray sum",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+    "videoUrl": "https://youtu.be/AHZpyENo7k4?si=QJpof4R1hHokm1hw",
+    "articleUrl": "https://takeuforward.org/data-structure/kadanes-algorithm-maximum-subarray-sum-in-an-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Print subarray with maximum subarray sum (extended version of above problem)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/AHZpyENo7k4",
+    "articleUrl": "https://takeuforward.org/data-structure/kadanes-algorithm-maximum-subarray-sum-in-an-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Stock Buy and Sell",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "videoUrl": "https://youtu.be/excAOvwF_Wk",
+    "articleUrl": "https://takeuforward.org/data-structure/stock-buy-and-sell/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Rearrange array elements by sign",
+    "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+    "videoUrl": "https://youtu.be/h4aBagy4Uok",
+    "articleUrl": "https://takeuforward.org/arrays/rearrange-array-elements-by-sign/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Next Permutation",
+    "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
+    "videoUrl": "https://youtu.be/JDOXKqF60RQ",
+    "articleUrl": "https://takeuforward.org/data-structure/next_permutation-find-next-lexicographically-greater-permutation/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Leaders in an Array",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/cHrH9CQ8pmY",
+    "articleUrl": "https://takeuforward.org/data-structure/leaders-in-an-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Longest Consecutive Sequence in an Array",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/solution/",
+    "videoUrl": "https://youtu.be/oO5uLE7EUlM",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-consecutive-sequence-in-an-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Set Matrix Zeroes",
+    "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+    "videoUrl": "https://youtu.be/N0MgLvceX7M",
+    "articleUrl": "https://takeuforward.org/data-structure/set-matrix-zero/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Rotate matrix by 90 degrees",
+    "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+    "videoUrl": "https://youtu.be/Z0R2u6gd3GU",
+    "articleUrl": "https://takeuforward.org/data-structure/rotate-image-by-90-degree/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Print the matrix in spiral manner",
+    "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+    "videoUrl": "https://youtu.be/3Zv-s9UUrFM",
+    "articleUrl": "https://takeuforward.org/data-structure/spiral-traversal-of-matrix/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Count subarrays with given sum",
+    "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+    "videoUrl": "https://www.youtube.com/watch?v=xvNwoz-ufXA&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&index=32",
+    "articleUrl": "https://takeuforward.org/arrays/count-subarray-sum-equals-k/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Pascal's Triangle I",
+    "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+    "videoUrl": "https://youtu.be/bR7mQgwQ_o8",
+    "articleUrl": "https://takeuforward.org/data-structure/program-to-generate-pascals-triangle"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Majority Element-II",
+    "leetcodeUrl": "https://leetcode.com/problems/majority-element-ii/",
+    "videoUrl": "https://youtu.be/vwZj1K0e9U8",
+    "articleUrl": "https://takeuforward.org/data-structure/majority-elementsn-3-times-find-the-elements-that-appears-more-than-n-3-times-in-the-array/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "3 Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+    "videoUrl": "https://youtu.be/DhFh8Kw7ymk",
+    "articleUrl": "https://takeuforward.org/data-structure/3-sum-find-triplets-that-add-up-to-a-zero/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "4 Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+    "videoUrl": "https://youtu.be/eD95WRfh81c",
+    "articleUrl": "https://takeuforward.org/data-structure/4-sum-find-quads-that-add-up-to-a-target-value/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Largest Subarray with Sum 0",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=xmguZ6GbatA&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=23",
+    "articleUrl": "https://takeuforward.org/data-structure/length-of-the-longest-subarray-with-zero-sum/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Count subarrays with given xor K",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/eZr-6p0B7ME",
+    "articleUrl": "https://takeuforward.org/data-structure/count-the-number-of-subarrays-with-given-xor-k/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Merge Overlapping Subintervals",
+    "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+    "videoUrl": "https://youtu.be/IexN60k62jo",
+    "articleUrl": "https://takeuforward.org/data-structure/merge-overlapping-sub-intervals/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Merge two sorted arrays without extra space",
+    "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+    "videoUrl": "https://youtu.be/n7uwj04E0I4",
+    "articleUrl": "https://takeuforward.org/data-structure/merge-two-sorted-arrays-without-extra-space/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Find the repeating and missing number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/2D0D8HE6uak",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-repeating-and-missing-numbers/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Count Inversions",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/AseUmwVNaoY",
+    "articleUrl": "https://takeuforward.org/data-structure/count-inversions-in-an-array"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Reverse Pairs",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+    "videoUrl": "https://youtu.be/0e4bZaP3MDI",
+    "articleUrl": "https://takeuforward.org/data-structure/count-reverse-pairs/"
+  },
+  {
+    "topic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subTopic": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "problemName": "Maximum Product Subarray in an Array",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-product-subarray-in-an-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Search X in sorted array",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+    "videoUrl": "https://youtu.be/MHf6awe89xw",
+    "articleUrl": "https://takeuforward.org/data-structure/binary-search-explained/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Lower Bound",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/6zhGS79oQ4k",
+    "articleUrl": "https://takeuforward.org/arrays/implement-lower-bound-bs-2/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Upper Bound",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/6zhGS79oQ4k",
+    "articleUrl": "https://takeuforward.org/arrays/implement-upper-bound/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Search insert position",
+    "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/#:~:text=Search%20Insert%20Position%20%2D%20LeetCode&text=Given%20a%20sorted%20array%20of,(log%20n)%20runtime%20complexity.",
+    "videoUrl": "https://youtu.be/6zhGS79oQ4k",
+    "articleUrl": "https://takeuforward.org/arrays/search-insert-position/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Floor and Ceil in Sorted Array",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=6zhGS79oQ4k&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=3",
+    "articleUrl": "https://takeuforward.org/arrays/floor-and-ceil-in-sorted-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "First and last occurrence",
+    "leetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+    "videoUrl": "https://youtu.be/hjR1IYVx9lY",
+    "articleUrl": "https://takeuforward.org/data-structure/last-occurrence-in-a-sorted-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Count Occurrences in a Sorted Array",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/hjR1IYVx9lY",
+    "articleUrl": "https://takeuforward.org/data-structure/count-occurrences-in-sorted-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Search in rotated sorted array-I",
+    "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "videoUrl": "https://www.youtube.com/watch?v=r3pMQ8-Ad5s&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=64",
+    "articleUrl": "https://takeuforward.org/data-structure/search-element-in-a-rotated-sorted-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Search in rotated sorted array-II",
+    "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+    "videoUrl": "https://youtu.be/w2G2W8l__pc",
+    "articleUrl": "https://takeuforward.org/arrays/search-element-in-rotated-sorted-array-ii"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find minimum in Rotated Sorted Array",
+    "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "videoUrl": "https://youtu.be/nhEMDKMB44g",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-in-rotated-sorted-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find out how many times the array is rotated",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/jtSiWTPLwd0",
+    "articleUrl": "https://takeuforward.org/arrays/find-out-how-many-times-the-array-has-been-rotated/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Single element in a Sorted Array",
+    "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+    "videoUrl": "https://youtu.be/AZOmHuHadxQ",
+    "articleUrl": "https://takeuforward.org/data-structure/search-single-element-in-a-sorted-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find peak element",
+    "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/#:~:text=Find%20Peak%20Element%20%2D%20LeetCode&text=A%20peak%20element%20is%20an,to%20any%20of%20the%20peaks.",
+    "videoUrl": "https://youtu.be/cXxmbemS6XM",
+    "articleUrl": "https://takeuforward.org/data-structure/peak-element-in-array/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find square root of a number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Bsv3FPUX_BA",
+    "articleUrl": "https://takeuforward.org/binary-search/finding-sqrt-of-a-number-using-binary-search/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find Nth root of a number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=WjpswYrS2nY&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=62",
+    "articleUrl": "https://takeuforward.org/data-structure/nth-root-of-a-number-using-binary-search/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Koko eating bananas",
+    "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+    "videoUrl": "https://youtu.be/qyfekrNni90",
+    "articleUrl": "https://takeuforward.org/binary-search/koko-eating-bananas/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Minimum days to make M bouquets",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+    "videoUrl": "https://youtu.be/TXAuxeYBTdg",
+    "articleUrl": "https://takeuforward.org/arrays/minimum-days-to-make-m-bouquets/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find the smallest divisor",
+    "leetcodeUrl": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+    "videoUrl": "https://youtu.be/UvBKTVaG6U8",
+    "articleUrl": "https://takeuforward.org/arrays/find-the-smallest-divisor-given-a-threshold/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Capacity to Ship Packages Within D Days",
+    "leetcodeUrl": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+    "videoUrl": "https://youtu.be/MG-Ac4TAvTY",
+    "articleUrl": "https://takeuforward.org/arrays/capacity-to-ship-packages-within-d-days/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Kth Missing Positive Number",
+    "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/#:~:text=Given%20an%20array%20arr%20of,13%2C...%5D.",
+    "videoUrl": "https://youtu.be/uZ0N_hZpyps",
+    "articleUrl": "https://takeuforward.org/arrays/kth-missing-positive-number/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Aggressive Cows",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/R_Mfw4ew-Vo",
+    "articleUrl": "https://takeuforward.org/data-structure/aggressive-cows-detailed-solution/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Book Allocation Problem",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=gYmWHvRHu-s&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=69",
+    "articleUrl": "https://takeuforward.org/data-structure/allocate-minimum-number-of-pages/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Split array - largest sum",
+    "leetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/",
+    "videoUrl": "https://www.youtube.com/watch?v=thUd_WJn6wk&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=20",
+    "articleUrl": "https://takeuforward.org/arrays/split-array-largest-sum/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Painter's Partition",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=thUd_WJn6wk&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=20",
+    "articleUrl": "https://takeuforward.org/arrays/painters-partition-problem/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Minimize Max Distance to Gas Station",
+    "leetcodeUrl": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/",
+    "videoUrl": "https://www.youtube.com/watch?v=kMSBvlZ-_HA&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=21",
+    "articleUrl": "https://takeuforward.org/arrays/minimise-maximum-distance-between-gas-stations/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Median of 2 sorted arrays",
+    "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+    "videoUrl": "https://www.youtube.com/watch?v=NTop3VTjmxk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=65",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/median-of-2-sorted-arrays?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Kth element of 2 sorted arrays",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/D1oDwWCq50g",
+    "articleUrl": "https://takeuforward.org/data-structure/k-th-element-of-two-sorted-arrays/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find row with maximum 1's",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/SCz-1TtYxDI",
+    "articleUrl": "https://takeuforward.org/arrays/find-the-row-with-maximum-number-of-1s/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Search in a 2D matrix",
+    "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+    "videoUrl": "https://youtu.be/ZYpYur0znng",
+    "articleUrl": "https://takeuforward.org/data-structure/search-in-a-sorted-2d-matrix/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Search in 2D matrix - II",
+    "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+    "videoUrl": "https://youtu.be/9ZbB397jU4k",
+    "articleUrl": "https://takeuforward.org/arrays/search-in-a-row-and-column-wise-sorted-matrix/"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Find Peak Element - II",
+    "leetcodeUrl": "https://leetcode.com/problems/find-a-peak-element-ii/",
+    "videoUrl": "https://youtu.be/nGGp5XBzC4g?si=WCop5C6Azj5gAELH",
+    "articleUrl": "https://takeuforward.org/data-structure/find-peak-element-2d-matrix"
+  },
+  {
+    "topic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subTopic": "Binary Search [1D, 2D Arrays, Search Space]",
+    "problemName": "Matrix Median",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Q9wXgdxJq48?si=ScI_0uzJh7yg8nrX",
+    "articleUrl": "https://takeuforward.org/data-structure/median-of-row-wise-sorted-matrix/"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Remove Outermost Parentheses",
+    "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/remove-outermost-parentheses"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Reverse words in a given string / Palindrome Check",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-words-in-a-string/"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Largest Odd Number in a String",
+    "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/largest-odd-number-in-a-string"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Longest Common Prefix",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/longest-common-prefix"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Isomorphic String",
+    "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/isomorphic-string"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Rotate String",
+    "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-one-string-is-rotation-of-another"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Check if two strings are anagram of each other",
+    "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/#:~:text=Given%20two%20strings%20s%20and,the%20original%20letters%20exactly%20once.&text=Constraints%3A,.length%20%3C%3D%205%20*%2010",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-two-strings-are-anagrams-of-each-other/"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Sort Characters by Frequency",
+    "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/sort-characters-by-frequency"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Maximum Nesting Depth of the Parentheses",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-nesting-depth-of-parenthesis"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Roman to Integer",
+    "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/roman-numerals-to-integer"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "String to Integer (atoi)",
+    "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/recursive-implementation-of-atoi"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Count Number of Substrings",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/count-number-of-substrings"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Longest Palindromic Substring",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/longest-palindromic-substring?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Sum of Beauty of All Substrings",
+    "leetcodeUrl": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/sum-of-beauty-of-all-substring"
+  },
+  {
+    "topic": "Strings [Basic and Medium]",
+    "subTopic": "Strings [Basic and Medium]",
+    "problemName": "Reverse every word in a string",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-words-in-a-string/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Introduction to Singly LinkedList",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Nq7ok-OyEpg?si=9PR1o8OPRWil7fRA",
+    "articleUrl": "https://takeuforward.org/linked-list/linked-list-introduction"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Insertion at the head of Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/VaECK03Dz-g?si=vHSwdf9jhE05adKM&t=1934",
+    "articleUrl": "https://takeuforward.org/linked-list/insert-at-the-head-of-a-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Deletion of the head of LL",
+    "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+    "videoUrl": "https://youtu.be/VaECK03Dz-g?si=CRaBHbOo2bHFbOT5",
+    "articleUrl": "https://takeuforward.org/data-structure/delete-last-node-of-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Find the length of the Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Nq7ok-OyEpg?si=xqQbukLfo2oZ6C6s&t=2240",
+    "articleUrl": "https://takeuforward.org/linked-list/find-the-length-of-a-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Search in Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Nq7ok-OyEpg?si=WNXcIaXZ_B6cNq0s&t=2524",
+    "articleUrl": "https://takeuforward.org/linked-list/search-an-element-in-a-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Introduction to Doubly LL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/0eKMU10uEDI?si=uDnoj_C5ghEpNLvP",
+    "articleUrl": "https://takeuforward.org/linked-list/introduction-to-doubly-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Insert node before head in Doubly Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/0eKMU10uEDI?si=J5a0pQTosimcO_aA&t=2684",
+    "articleUrl": "https://takeuforward.org/data-structure/insert-at-end-of-doubly-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Delete head of Doubly Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/0eKMU10uEDI?si=sE7jqrW46lfRHVLd&t=853",
+    "articleUrl": "https://takeuforward.org/data-structure/delete-last-node-of-a-doubly-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Reverse a Doubly Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/u3WUW2qe6ww?si=96Wwlju72IvmzkxE",
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-a-doubly-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Middle of a LinkedList [TortoiseHare Method]",
+    "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "videoUrl": "https://youtu.be/7LjQ57RqgEc?si=ir_rRDio38rhamU_",
+    "articleUrl": "https://takeuforward.org/data-structure/find-middle-element-in-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Reverse a LinkedList [Iterative]",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+    "videoUrl": "https://youtu.be/D2vI2DNJGd8?si=RCaLSx01qR21IBdh",
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Reverse a LL",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+    "videoUrl": "https://youtu.be/D2vI2DNJGd8?si=RCaLSx01qR21IBdh",
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Detect a loop in LL",
+    "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+    "videoUrl": "https://youtu.be/wiOo4DC5GGA?si=zagt6O6tFXc4_3cx",
+    "articleUrl": "https://takeuforward.org/data-structure/detect-a-cycle-in-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Find the starting point in LL",
+    "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/",
+    "videoUrl": "https://youtu.be/2Kd0KKmmHFc?si=7UreDPRjRvapeVB0",
+    "articleUrl": "https://takeuforward.org/data-structure/starting-point-of-loop-in-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Length of loop in LL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/I4g1qbkTPus?si=ONktpqewvx57T8pF",
+    "articleUrl": "https://takeuforward.org/linked-list/length-of-loop-in-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Check if LL is palindrome or not",
+    "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+    "videoUrl": "https://youtu.be/lRY_G-u_8jk?si=BpM8hRYvXSYyjl-G",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-given-linked-list-is-plaindrome/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Segregate odd and even nodes in Linked List",
+    "leetcodeUrl": "https://leetcode.com/problems/odd-even-linked-list/",
+    "videoUrl": "https://youtu.be/qf6qp7GzD5Q?si=JozAyXUdT8EJMSCQ",
+    "articleUrl": "https://takeuforward.org/data-structure/segregate-even-and-odd-nodes-in-linkedlist"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Remove Nth node from the back of the LL",
+    "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+    "videoUrl": "https://youtu.be/3kMKYQ2wNIU?si=DtFDnPU7z9HMz_GM",
+    "articleUrl": "https://takeuforward.org/data-structure/remove-n-th-node-from-the-end-of-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Delete the middle node in LL",
+    "leetcodeUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/#:~:text=You%20are%20given%20the%20head,than%20or%20equal%20to%20x%20.",
+    "videoUrl": "https://youtu.be/ePpV-_pfOeI?si=Au9GsZkVO57j6SiN",
+    "articleUrl": "https://takeuforward.org/linked-list/delete-the-middle-node-of-the-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Sort LL",
+    "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+    "videoUrl": "https://youtu.be/8ocB7a_c-Cc?si=Gv-Y8q8-WyARoV35",
+    "articleUrl": "https://takeuforward.org/linked-list/sort-a-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Sort a Linked List of 0's 1's and 2's",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/gRII7LhdJWc?si=l3qRC7w3NhY7OAqw",
+    "articleUrl": "https://takeuforward.org/data-structure/sort-a-linked-list-of-0s-1s-and-2s-by-changing-links"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Find the intersection point of Y LL",
+    "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+    "videoUrl": "https://youtu.be/0DYoPz2Tpt4?si=L-uJs5yXUxj4VJM2",
+    "articleUrl": "https://takeuforward.org/data-structure/find-intersection-of-two-linked-lists/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Add one to a number represented by LL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/aXQWhbvT3w0?si=uRgU9S4r5cVmnUy7",
+    "articleUrl": "https://takeuforward.org/data-structure/add-1-to-a-number-represented-by-ll"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Add two numbers in Linked List",
+    "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+    "videoUrl": "https://www.youtube.com/watch?v=LBVsXSMOIk4&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=32",
+    "articleUrl": "https://takeuforward.org/data-structure/add-two-numbers-represented-as-linked-lists/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Delete all occurrences of a key in DLL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Mh0NH_SD92k?si=tCYshBRi1upMqSVz",
+    "articleUrl": "https://takeuforward.org/Delete%20all%20occurrences%20of%20a%20key%20in%20DLL"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Find Pairs with Given Sum in Doubly Linked List",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/YitR4dQsddE?si=iZAC259hdngV_OxC",
+    "articleUrl": "https://takeuforward.org/data-structure/find-pairs-with-given-sum-in-doubly-linked-list"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Remove duplicated from sorted DLL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/YJKVTnOJXSY?si=AsZoNUoewetsBjr0",
+    "articleUrl": "https://takeuforward.org/data-structure/remove-duplicates-from-sorted-dll"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Reverse LL in group of given size K",
+    "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+    "videoUrl": "https://youtu.be/lIar1skcQYI?si=_jFghHKX4eaK36a1",
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-linked-list-in-groups-of-size-k/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Rotate a LL",
+    "leetcodeUrl": "https://leetcode.com/problems/rotate-list/description/",
+    "videoUrl": "https://youtu.be/uT7YI7XbTY8?si=ZaChW3a68c_v54Is",
+    "articleUrl": "https://takeuforward.org/data-structure/rotate-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Flattening of LL",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/ykelywHJWLg?si=InMg9MmTHzY22NSR",
+    "articleUrl": "https://takeuforward.org/data-structure/flattening-a-linked-list/"
+  },
+  {
+    "topic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subTopic": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "problemName": "Clone a LL with random and next pointer",
+    "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+    "videoUrl": "https://youtu.be/q570bKdrnlw?si=epZtpWvtNwuTf23o",
+    "articleUrl": "https://takeuforward.org/data-structure/clone-linked-list-with-random-and-next-pointer/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Recursive Implementation of atoi()",
+    "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/recursive-implementation-of-atoi"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Pow(x, n)",
+    "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+    "videoUrl": "https://youtu.be/l0YC3876qxg",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-powxn-x-raised-to-the-power-n/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Count Good Numbers",
+    "leetcodeUrl": "https://leetcode.com/problems/count-good-numbers/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/count-good-numbers"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Sort a stack using recursion",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/sort-a-stack"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Reverse a Stack",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/reverse-a-stack-using-recursion"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Generate Binary Strings Without Consecutive 1s",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/generate-all-binary-strings"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Generate Parentheses",
+    "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/generate-parenthesis"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Power Set",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=b7AYbpM5YrE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=67",
+    "articleUrl": "https://takeuforward.org/data-structure/power-set-print-all-the-possible-subsequences-of-the-string/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Learn All Patterns of Subsequences (Theory)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=eQCS_v3bw0Q&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=7",
+    "articleUrl": "https://takeuforward.org/data-structure/learn-all-patterns-of-subsequences-theory"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Count all subsequences with sum K",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/count-all-subsequences-with-sum-k"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Check if there exists a subsequence with sum K",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-there-exists-a-subsequence-with-sum-k"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Combination Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/combination-sum/",
+    "videoUrl": "https://www.youtube.com/watch?v=OyZFFqQtu98&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=49",
+    "articleUrl": "https://takeuforward.org/data-structure/combination-sum-1/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Combination Sum II",
+    "leetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
+    "videoUrl": "https://www.youtube.com/watch?v=G1fRTGRxXU8&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=50",
+    "articleUrl": "https://takeuforward.org/data-structure/combination-sum-ii-find-all-unique-combinations/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Subsets I",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=rYkfBRtMJr8&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=52",
+    "articleUrl": "https://takeuforward.org/data-structure/subset-sum-sum-of-all-subsets/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Subsets II",
+    "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+    "videoUrl": "https://www.youtube.com/watch?v=RIn3gOkbhQE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=53",
+    "articleUrl": "https://takeuforward.org/data-structure/subset-ii-print-all-the-unique-subsets/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Combination Sum III",
+    "leetcodeUrl": "https://leetcode.com/problems/combination-sum-iii/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/combination-sum-iii"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Letter Combinations of a Phone Number",
+    "leetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/letter-combinations-of-a-phone-number"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Palindrome partitioning",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/_H8V5hJUGd0",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/palindrome-partitioning?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Word Search",
+    "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/word-search-leetcode/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "N Queen",
+    "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+    "videoUrl": "https://www.youtube.com/watch?v=i05Ju7AftcM&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=57",
+    "articleUrl": "https://takeuforward.org/data-structure/n-queen-problem-return-all-distinct-solutions-to-the-n-queens-puzzle/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Rat in a Maze",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=bLGZhJlt4y0&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=60",
+    "articleUrl": "https://takeuforward.org/data-structure/rat-in-a-maze/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Word Break",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/word-break?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "M Coloring Problem",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=wuVwUK25Rfc&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=59",
+    "articleUrl": "https://takeuforward.org/data-structure/m-coloring-problem/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Sudoku Solver",
+    "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+    "videoUrl": "https://www.youtube.com/watch?v=FWAIf_EVUKE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=58",
+    "articleUrl": "https://takeuforward.org/data-structure/sudoku-solver/"
+  },
+  {
+    "topic": "Recursion [PatternWise]",
+    "subTopic": "Recursion [PatternWise]",
+    "problemName": "Expression Add Operators",
+    "leetcodeUrl": "https://leetcode.com/problems/expression-add-operators/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/expression-add-operators"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Introduction to Bits and Tricks",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/qQd-ViW7bfk?si=QtdNaRhHmZb08Mr8",
+    "articleUrl": "https://takeuforward.org/data-structure/introduction-to-bit-manipulation-theory"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Check if the i-th bit is Set or Not",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-the-i-th-bit-is-set-or-not"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Check if a Number is Odd or Not",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-a-number-is-odd-or-not"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Check if a Number is Power of 2 or Not",
+    "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+    "videoUrl": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-a-number-is-power-of-2-or-not"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Count the Number of Set Bits",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+    "articleUrl": "https://takeuforward.org/data-structure/count-the-number-of-set-bits"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Set/Unset the rightmost unset bit",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+    "articleUrl": "https://takeuforward.org/data-structure/set-the-rightmost-bit"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Swap Two Numbers",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+    "articleUrl": "https://takeuforward.org/data-structure/swap-two-numbers"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Divide two numbers without multiplication and division",
+    "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+    "videoUrl": "https://youtu.be/pBD4B1tzgVc?si=G9c5pEE-RrzeU6sz",
+    "articleUrl": "https://takeuforward.org/data-structure/divide-two-integers-without-using-multiplication-division-and-mod-operator"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Minimum Bit Flips to Convert Number",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+    "videoUrl": "https://youtu.be/OOdrmcfZXd8?si=rnkRVz1UiVBKWC69",
+    "articleUrl": "https://takeuforward.org/data-structure/count-number-of-bits-to-be-flipped-to-convert-a-to-b"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Single Number - I",
+    "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+    "videoUrl": "https://youtu.be/bYWLJb3vCWY?t=1369",
+    "articleUrl": "https://takeuforward.org/arrays/find-the-number-that-appears-once-and-the-other-numbers-twice/"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Power Set Bit Manipulation",
+    "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+    "videoUrl": "https://youtu.be/LqKaUv1G3_I?si=UXU_T5OsHiokPRvP",
+    "articleUrl": "https://takeuforward.org/bit-manipulation/power-set-bit-manipulation"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "XOR of numbers in a given range",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/WqGb7159h7Q?si=uGUEbNUUaIN_6Vvr",
+    "articleUrl": "https://takeuforward.org/data-structure/find-xor-of-numbers-from-l-to-r"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Single Number - III",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/UA5JnV1J2sI?si=VFBRJyb3boZvx_r1",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-two-numbers-appearing-odd-number-of-times"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Print Prime Factors of a Number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/LT7XhVdeRyg?si=6HkjQokJRPTFai21",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-two-numbers-appearing-odd-number-of-times"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Divisors of a Number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/1xNbjMdbjug?t=1580",
+    "articleUrl": "https://takeuforward.org/data-structure/print-all-divisors-of-a-given-number/"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Count primes in range L to R",
+    "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+    "videoUrl": "https://youtu.be/g5Fuxn_AvSk?si=fv6Q-Po7wrMW0a5n",
+    "articleUrl": "https://takeuforward.org/data-structure/sieve-of-eratosthenes"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Prime factorisation of a Number",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/LT7XhVdeRyg?si=6HkjQokJRPTFai21",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-two-numbers-appearing-odd-number-of-times"
+  },
+  {
+    "topic": "Bit Manipulation [Concepts & Problems]",
+    "subTopic": "Bit Manipulation [Concepts & Problems]",
+    "problemName": "Pow(x,n)",
+    "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+    "videoUrl": "https://youtu.be/l0YC3876qxg",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-powxn-x-raised-to-the-power-n/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement Stack using Arrays",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-stack-using-array/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement Queue using Arrays",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-queue-using-array/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement Stack using Queue",
+    "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+    "videoUrl": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-stack-using-single-queue"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement Queue using Stack",
+    "leetcodeUrl": "https://leetcode.com/problems/implement-queue-using-stacks/",
+    "videoUrl": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-queue-using-stack/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement stack using Linkedlist",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-stack-using-linked-list/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement queue using Linkedlist",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-queue-using-linked-list/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Balanced Paranthesis",
+    "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+    "videoUrl": "https://youtu.be/xwjS0iZhw4I?si=UoyKpFn4Q3nf5h2R",
+    "articleUrl": "https://takeuforward.org/data-structure/check-for-balanced-parentheses/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Implement Min Stack",
+    "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+    "videoUrl": "https://youtu.be/NdDIaH91P0g?si=4_Jbsq5trFvfSdUY",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-min-stack-o2n-and-on-space-complexity/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Infix to Postfix Conversion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/4pIc9UBHJtk?si=ryeVvQWpCgwbTQrh",
+    "articleUrl": "https://takeuforward.org/data-structure/infix-to-postfix/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Prefix to Infix Conversion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/4pIc9UBHJtk?si=ryeVvQWpCgwbTQrh",
+    "articleUrl": "https://takeuforward.org/data-structure/prefix-to-infix-conversion"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Prefix to Postfix Conversion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P",
+    "articleUrl": "https://takeuforward.org/data-structure/prefix-to-postfix-conversion"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Postfix to Prefix Conversion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P",
+    "articleUrl": "https://takeuforward.org/data-structure/postfix-to-prefix-conversion"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Postfix to Infix Conversion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P",
+    "articleUrl": "https://takeuforward.org/data-structure/postfix-to-infix"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Infix to Prefix Conversion",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/4pIc9UBHJtk?si=0pWtyDC1GhbiYP3P",
+    "articleUrl": "https://takeuforward.org/data-structure/infix-to-prefix/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Next Greater Element",
+    "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+    "videoUrl": "https://youtu.be/e7XQLtOQM3I?si=QdcHpTtx6gAHsext",
+    "articleUrl": "https://takeuforward.org/data-structure/next-greater-element-using-stack/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Next Greater Element - 2",
+    "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
+    "videoUrl": "https://youtu.be/7PrncD7v9YQ?si=UkBc7eVy9HGlBpeW",
+    "articleUrl": "https://takeuforward.org/data-structure/next-greater-element-2"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Next Smaller Element",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/next-smaller-element"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Number of Greater Elements to the Right",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-nges-to-the-right"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Trapping Rainwater",
+    "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+    "videoUrl": "https://youtu.be/1_5VuquLbXg?si=NFG6df318_6OtGvg",
+    "articleUrl": "https://takeuforward.org/data-structure/trapping-rainwater/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Sum of Subarray Minimums",
+    "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+    "videoUrl": "https://youtu.be/v0e8p9JCgRc?si=XAU7ekECgS5nboRw",
+    "articleUrl": "https://takeuforward.org/data-structure/sum-of-subarray-minimums"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Asteroid Collision",
+    "leetcodeUrl": "https://leetcode.com/problems/asteroid-collision/",
+    "videoUrl": "https://youtu.be/_eYGqw_VDR4?si=YyxibcHq800RqgIQ",
+    "articleUrl": "https://takeuforward.org/data-structure/asteroid-collision"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Sum of Subarray Ranges",
+    "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "videoUrl": "https://youtu.be/gIrMptNPf5M?si=Q_GHuBvzZVs27X_U",
+    "articleUrl": "https://takeuforward.org/data-structure/sum-of-subarray-ranges"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Remove K Digits",
+    "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+    "videoUrl": "https://youtu.be/jmbuRzYPGrg?si=WN387gwQ7aXWkUao",
+    "articleUrl": "https://takeuforward.org/data-structure/remove-k-digits"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Largest rectangle in a histogram",
+    "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+    "videoUrl": "https://youtu.be/Bzat9vgD0fs?si=DiBlLejXcr6EJoyB",
+    "articleUrl": "https://takeuforward.org/data-structure/area-of-largest-rectangle-in-histogram/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Maximum Rectangles",
+    "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+    "videoUrl": "https://youtu.be/tOylVCugy9k",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-rectangle-area-with-all-1s-dp-on-rectangles-dp-55/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Sliding Window Maximum",
+    "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
+    "videoUrl": "https://youtu.be/NwBvene4Imo?si=eU1PY-bcQfk5wdog",
+    "articleUrl": "https://takeuforward.org/data-structure/sliding-window-maximum/"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Stock span problem",
+    "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+    "videoUrl": "https://youtu.be/eay-zoSRkVc?si=deNNe5i38BOAntha",
+    "articleUrl": "https://takeuforward.org/data-structure/stock-span-problem"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "Celebrity Problem",
+    "leetcodeUrl": "https://leetcode.com/accounts/login/?next=/problems/find-the-celebrity/",
+    "videoUrl": "https://youtu.be/cEadsbTeze4?si=olXYfOs7l-SEn2zl",
+    "articleUrl": "https://takeuforward.org/data-structure/celebrity-problem"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "LRU Cache",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/program-for-least-recently-used-lru-page-replacement-algorithm"
+  },
+  {
+    "topic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subTopic": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "problemName": "LFU Cache",
+    "leetcodeUrl": "https://leetcode.com/problems/lfu-cache/",
+    "videoUrl": "https://www.youtube.com/watch?v=0PSB9y8ehbk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=79",
+    "articleUrl": "https://takeuforward.org/data-structure/lfu-cache"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Longest Substring Without Repeating Characters",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "videoUrl": "https://youtu.be/-zSxTJkcdAo?si=I2zfR-vlDMg0zU9z",
+    "articleUrl": "https://takeuforward.org/data-structure/length-of-longest-substring-without-any-repeating-character/"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Max Consecutive Ones III",
+    "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+    "videoUrl": "https://youtu.be/3E4JBHSLpYk?si=SoOW64pP6otEKxBw",
+    "articleUrl": "https://takeuforward.org/data-structure/max-consecutive-ones-iii"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Fruit Into Baskets",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/e3bs0uA1NhQ?si=gR8pO62u-nJeFAXk",
+    "articleUrl": "https://takeuforward.org/data-structure/fruit-into-baskets"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Longest Repeating Character Replacement",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+    "videoUrl": "https://youtu.be/_eNhaDCr6P0?si=pBWcEjozF5poom0p",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-repeating-character-replacement"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Binary Subarrays With Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+    "videoUrl": "https://youtu.be/XnMdNUkX6VM?si=Nyt8EveeLUg8lmty",
+    "articleUrl": "https://takeuforward.org/data-structure/binary-subarray-with-sum"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Count number of Nice subarrays",
+    "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+    "videoUrl": "https://youtu.be/j_QOv9OT9Og?si=Oq5-5hyFkzVSOZpP",
+    "articleUrl": "https://takeuforward.org/data-structure/count-number-of-nice-subarrays"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Number of Substrings Containing All Three Characters",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+    "videoUrl": "https://youtu.be/xtqN4qlgr8s?si=kuaLHVOLXhh5Z2tW",
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-substring-containing-all-three-characters"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Maximum Points You Can Obtain from Cards",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+    "videoUrl": "https://youtu.be/pBWCOCS636U?si=-X64rY67noxvOwrG",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-point-you-can-obtain-from-cards"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Longest Substring With At Most K Distinct Characters",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/",
+    "videoUrl": "https://youtu.be/teM9ZsVRQyc?si=Kh0_u6aCkkBU3Q33",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-substring-with-at-most-k-distinct-characters"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Subarrays with K Different Integers",
+    "leetcodeUrl": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+    "videoUrl": "https://youtu.be/7wYGbV_LsX4?si=KWa48RgLDCvdNqRb",
+    "articleUrl": "https://takeuforward.org/data-structure/subarray-with-k-different-integers"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Minimum Window Substring",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+    "videoUrl": "https://youtu.be/WJaij9ffOIY?si=-xnsWIH84zWU0ICd",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/minimum-window-substring-?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Sliding Window & Two Pointer Combined Problems",
+    "subTopic": "Sliding Window & Two Pointer Combined Problems",
+    "problemName": "Minimum Window Subsequence",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-window-subsequence/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/minimum-window-subsequence?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Heaps (Theory Video)",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/introduction-to-priority-queues-using-binary-heaps"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Implement Min Heap",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/implement-min-heap?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Check if an array represents a min heap",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-an-array-represents-a-min-heap"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Convert Min Heap to Max Heap",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/convert-min-heap-to-max-heap?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "K-th Largest element in an array",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/kth-largest-smallest-element-in-an-array/"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Kth smallest element in an array [use priority queue]",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/kth-largest-smallest-element-in-an-array/"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Sort K sorted array",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/sort-k-sorted-array"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Merge K sorted Lists",
+    "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/merge-m-sorted-lists"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Replace Elements by Their Rank",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/replace-elements-by-its-rank-in-the-array/"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Task Scheduler",
+    "leetcodeUrl": "https://leetcode.com/problems/task-scheduler/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/task-scheduler"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Hand of Straights",
+    "leetcodeUrl": "https://leetcode.com/problems/hand-of-straights/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/hands-of-straights"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Design Twitter",
+    "leetcodeUrl": "https://leetcode.com/problems/design-twitter/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/design-twitter"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Minimum Cost to Connect Sticks",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-cost-to-connect-sticks"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Kth largest element in a stream of running integers",
+    "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/#:~:text=Implement%20KthLargest%20class%3A,largest%20element%20in%20the%20stream.",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/kth-largest-element-in-a-stream-of-running-integers"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Maximum Sum Combination",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-sum-combination"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Find Median from Data Stream",
+    "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/find-median-from-data-stream"
+  },
+  {
+    "topic": "Heaps [Learning, Medium, Hard Problems]",
+    "subTopic": "Heaps [Learning, Medium, Hard Problems]",
+    "problemName": "Top K Frequent Elements",
+    "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/top-k-frequent-elements"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Assign Cookies",
+    "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+    "videoUrl": "https://youtu.be/DIX2p7vb9co?si=GofAIDimue-Av0Fi",
+    "articleUrl": "https://takeuforward.org/data-structure/assign-cookies"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Fractional Knapsack",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/1ibsQrnuEEg?si=8R2By3wpHo0zZVHE",
+    "articleUrl": "https://takeuforward.org/data-structure/fractional-knapsack-problem-greedy-approach/"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Minimum coins",
+    "leetcodeUrl": "https://leetcode.com/problems/coin-change/",
+    "videoUrl": "https://www.youtube.com/watch?v=myPeWb3Y68A",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-coins-dp-20/"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Lemonade Change",
+    "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+    "videoUrl": "https://youtu.be/n_tmibEhO6Q?si=q1NW8MfPy0QU6fIl",
+    "articleUrl": "https://takeuforward.org/Greedy/lemonade-change"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Valid Paranthesis Checker",
+    "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+    "videoUrl": "https://youtu.be/cHT6sG_hUZI?si=XRHeyh7jOaLaTy3g",
+    "articleUrl": "https://takeuforward.org/data-structure/valid-paranthesis-checker"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "N meetings in one room",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/mKfhTotEguk?si=2RELeq18mpmIIN3Q",
+    "articleUrl": "https://takeuforward.org/data-structure/n-meetings-in-one-room/"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Jump Game - I",
+    "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+    "videoUrl": "https://youtu.be/tZAa_jJ3SwQ?si=voKd7n9VTLDRRNzJ",
+    "articleUrl": "https://takeuforward.org/Greedy/jump-game-i"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Jump Game II",
+    "leetcodeUrl": "https://leetcode.com/problems/jump-game-ii/",
+    "videoUrl": "https://youtu.be/7SBVnw7GSTk?si=9uUouBELh9K3m2jZ",
+    "articleUrl": "https://takeuforward.org/data-structure/jump-game-2"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Minimum number of platforms required for a railway",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/AsGzwR_FWok?si=165acXU_dtqOHuo9",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-number-of-platforms-required-for-a-railway/"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Job sequencing Problem",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/QbwltemZbRg?si=wvcemJ5BLPlTRmkG",
+    "articleUrl": "https://takeuforward.org/data-structure/job-sequencing-problem/"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Candy",
+    "leetcodeUrl": "https://leetcode.com/problems/candy/",
+    "videoUrl": "https://youtu.be/IIqVFvKE6RY?si=EjmuXZJNLQLUkEd7",
+    "articleUrl": "https://takeuforward.org/data-structure/candy"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Shortest Job First",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/3-QbX1iDbXs?si=IH8QZUblr01F7UoQ",
+    "articleUrl": "https://takeuforward.org/Greedy/shortest-job-first-or-sjf-cpu-scheduling"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Program for Least Recently Used (LRU) Page Replacement Algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/program-for-least-recently-used-lru-page-replacement-algorithm"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Insert Interval",
+    "leetcodeUrl": "https://leetcode.com/problems/insert-interval/",
+    "videoUrl": "https://youtu.be/xxRE-46OCC8?si=a7aPuIw16zDx2lAa",
+    "articleUrl": "https://takeuforward.org/?s=Insert+Interval"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Merge Intervals",
+    "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+    "videoUrl": "https://www.youtube.com/watch?v=2JzRBPFYbKE&list=PLgUwDviBIf0rPG3Ictpu74YWBQ1CaBkm2&index=6",
+    "articleUrl": "https://takeuforward.org/data-structure/merge-overlapping-sub-intervals/"
+  },
+  {
+    "topic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subTopic": "Greedy Algorithms [Easy, Medium/Hard]",
+    "problemName": "Non-overlapping Intervals",
+    "leetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/",
+    "videoUrl": "https://youtu.be/HDHQ8lAWakY?si=JVtLqboGdpUTOVjf",
+    "articleUrl": "https://takeuforward.org/data-structure/non-overlapping-intervals"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Introduction to Trees",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/_ANrF3FJm7I",
+    "articleUrl": "https://takeuforward.org/binary-tree/introduction-to-trees/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Introduction",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/_ANrF3FJm7I",
+    "articleUrl": "https://takeuforward.org/binary-tree/introduction-to-trees/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Binary Tree Representation in Java",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/hyLyW7rP24I",
+    "articleUrl": "https://takeuforward.org/binary-tree/binary-tree-representation-in-java/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Pre, Post, Inorder in one traversal",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/ySp2epYvgTE",
+    "articleUrl": "https://takeuforward.org/data-structure/preorder-inorder-postorder-traversals-in-one-traversal/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Preorder Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "videoUrl": "https://youtu.be/RlUu72JrOCQ",
+    "articleUrl": "https://takeuforward.org/data-structure/preorder-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Inorder Traversal of Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "videoUrl": "https://youtu.be/Z_NEgBgbRVI",
+    "articleUrl": "https://takeuforward.org/data-structure/inorder-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Postorder Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "videoUrl": "https://youtu.be/2YBhNLodD8Q",
+    "articleUrl": "https://takeuforward.org/data-structure/iterative-postorder-traversal-of-binary-tree-using-2-stack"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Level Order Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+    "videoUrl": "https://youtu.be/EoAsWbO7sqg",
+    "articleUrl": "https://takeuforward.org/data-structure/level-order-traversal-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Iterative Preorder Traversal of Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "videoUrl": "https://youtu.be/Bfqd8BsPVuw",
+    "articleUrl": "https://takeuforward.org/data-structure/iterative-preorder-traversal-of-binary-tree"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Iterative Inorder Traversal of Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "videoUrl": "https://youtu.be/lxTGsVXjwvM",
+    "articleUrl": "https://takeuforward.org/data-structure/inorder-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Post-order Traversal of Binary Tree using 2 stack",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "videoUrl": "https://youtu.be/2YBhNLodD8Q",
+    "articleUrl": "https://takeuforward.org/data-structure/iterative-postorder-traversal-of-binary-tree-using-2-stack"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Post-order Traversal of Binary Tree using 1 stack",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "videoUrl": "https://youtu.be/NzIGLLwZBS8",
+    "articleUrl": "https://takeuforward.org/data-structure/post-order-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Preorder, Inorder, and Postorder Traversal in one Traversal",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/ySp2epYvgTE",
+    "articleUrl": "https://takeuforward.org/data-structure/preorder-inorder-postorder-traversals-in-one-traversal/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Maximum Depth in BT",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "videoUrl": "https://youtu.be/eD3tmO66aBA",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-depth-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Check for balanced binary tree",
+    "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+    "videoUrl": "https://youtu.be/Yt50Jfbd8Po",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-the-binary-tree-is-balanced-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Diameter of Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "videoUrl": "https://youtu.be/Rezetez59Nk",
+    "articleUrl": "https://takeuforward.org/data-structure/calculate-the-diameter-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Maximum path sum",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+    "videoUrl": "https://youtu.be/WszrfSwMz58",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-sum-path-in-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Check if two trees are identical or not",
+    "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+    "videoUrl": "https://youtu.be/BhuvF_-PWS0",
+    "articleUrl": "https://takeuforward.org/data-structure/check-if-two-trees-are-identical/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Zig Zag or Spiral Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+    "videoUrl": "https://youtu.be/3OXWEdlIGl4",
+    "articleUrl": "https://takeuforward.org/data-structure/zig-zag-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Boundary Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/boundary-of-binary-tree/",
+    "videoUrl": "https://youtu.be/0ca1nvR0be4",
+    "articleUrl": "https://takeuforward.org/data-structure/boundary-traversal-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Vertical Order Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+    "videoUrl": "https://youtu.be/q_a6lpbKJdw",
+    "articleUrl": "https://takeuforward.org/data-structure/vertical-order-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Top View of BT",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Et9OCDNvJ78",
+    "articleUrl": "https://takeuforward.org/data-structure/top-view-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Bottom view of BT",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/0FtVY6I4pB8",
+    "articleUrl": "https://takeuforward.org/data-structure/bottom-view-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Right/Left View of Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/",
+    "videoUrl": "https://youtu.be/KV4mRzTjlAk",
+    "articleUrl": "https://takeuforward.org/data-structure/right-left-view-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Symmetric Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+    "videoUrl": "https://youtu.be/nKggiEpBE",
+    "articleUrl": "https://takeuforward.org/data-structure/check-for-symmetrical-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Print root to leaf path in BT",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/fmflMqVOC7k",
+    "articleUrl": "https://takeuforward.org/data-structure/print-root-to-node-path-in-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "LCA in BT",
+    "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+    "videoUrl": "https://youtu.be/_-QHfMDde90",
+    "articleUrl": "https://takeuforward.org/data-structure/lowest-common-ancestor-for-two-given-nodes/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Maximum Width of BT",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+    "videoUrl": "https://youtu.be/ZbybYvcVLks",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-width-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Children Sum Property in Binary Tree",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/fnmisPM6cVo",
+    "articleUrl": "https://takeuforward.org/data-structure/check-for-children-sum-property-in-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Print all nodes at a distance of K in BT",
+    "leetcodeUrl": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+    "videoUrl": "https://youtu.be/i9ORlEy6EsI",
+    "articleUrl": "https://takeuforward.org/data-structure/print-all-the-nodes-at-a-distance-of-k-in-a-binary-tree"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Minimum time taken to burn the BT from a given Node",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/2r5wLmQfD6g",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-time-taken-to-burn-the-binary-tree-from-a-node"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Count total nodes in a complete BT",
+    "leetcodeUrl": "https://leetcode.com/problems/count-complete-tree-nodes/",
+    "videoUrl": "https://youtu.be/u-yWemKGWO0",
+    "articleUrl": "https://takeuforward.org/binary-tree/count-number-of-nodes-in-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Requirements needed to construct a unique BT",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/9GMECGQgWrQ",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/requirements-needed-to-construct-a-unique-bt?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Construct a BT from Preorder and Inorder",
+    "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+    "videoUrl": "https://youtu.be/aZNaLrVebKQ",
+    "articleUrl": "https://takeuforward.org/data-structure/construct-a-binary-tree-from-inorder-and-preorder-traversal/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Construct the Binary Tree from Postorder and Inorder Traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+    "videoUrl": "https://youtu.be/LgLRTaEMRVc",
+    "articleUrl": "https://takeuforward.org/data-structure/construct-binary-tree-from-inorder-and-postorder-traversal/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Serialize and De-serialize BT",
+    "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+    "videoUrl": "https://youtu.be/-YbXySKJsX8",
+    "articleUrl": "https://takeuforward.org/data-structure/serialize-and-deserialize-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Morris Preorder Traversal of a Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "videoUrl": "https://youtu.be/80Zug6D1_r4",
+    "articleUrl": "https://takeuforward.org/data-structure/morris-preorder-traversal-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Morris Inorder Traversal of a Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "videoUrl": "https://youtu.be/80Zug6D1_r4",
+    "articleUrl": "https://takeuforward.org/data-structure/morris-inorder-traversal-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subTopic": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "problemName": "Flatten Binary Tree to Linked List",
+    "leetcodeUrl": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+    "videoUrl": "https://youtu.be/sWf7k1x9XR4",
+    "articleUrl": "https://takeuforward.org/data-structure/flatten-binary-tree-to-linked-list/"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Introduction to BST",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/p7-9UvDQZ3w",
+    "articleUrl": "https://takeuforward.org/binary-search-tree/introduction-to-binary-search-trees/"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Search in a Binary Search Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+    "videoUrl": "https://youtu.be/KcNt6v_56cc",
+    "articleUrl": "https://takeuforward.org/data-structure/search-in-a-binary-search-tree-2/"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Find Min/Max in BST",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/find-minmax-in-a-bst"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Floor and Ceil in a BST",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=xm_W1ub-K-w&list=PLgUwDviBIf0q8Hkd7bK2Bpryj2xVJk8Vk&index=43",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/floor-and-ceil-in-a-bst?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Floor in a Binary Search Tree",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/xm_W1ub-K-w",
+    "articleUrl": "https://takeuforward.org/binary-search-tree/floor-in-a-binary-search-tree/"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Insert a given node in BST",
+    "leetcodeUrl": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+    "videoUrl": "https://youtu.be/FiFiNvM29ps",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/insert-a-given-node-in-bst?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Delete a node in BST",
+    "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-bst/",
+    "videoUrl": "https://youtu.be/kouxiP_H5WE",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/delete-a-node-in-bst?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Kth Smallest and Largest element in BST",
+    "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+    "videoUrl": "https://youtu.be/9TJYWh0adfk",
+    "articleUrl": "https://takeuforward.org/data-structure/kth-largest-smallest-element-in-binary-search-tree/"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Check if a tree is a BST or not",
+    "leetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "videoUrl": "https://youtu.be/f-sj7I5oXEI",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/check-if-a-tree-is-a-bst-or-not?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "LCA in BST",
+    "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+    "videoUrl": "https://youtu.be/cX_kPV_foZc",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/lca-in-bst?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Construct a BST from a preorder traversal",
+    "leetcodeUrl": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+    "videoUrl": "https://youtu.be/UmJT3j26t1I",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/construct-a-bst-from-a-preorder-traversal?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Inorder Successor/Predecessor in BST",
+    "leetcodeUrl": "https://leetcode.com/problems/inorder-successor-in-bst/",
+    "videoUrl": "https://youtu.be/SXKAD2svfmI",
+    "articleUrl": "https://takeuforward.org/data-structure/inorder-successorpredecessor-in-bst"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Merge 2 BST's",
+    "leetcodeUrl": "https://leetcode.com/problems/binary-search-tree-iterator/",
+    "videoUrl": "https://youtu.be/D2jMcmxU4bs",
+    "articleUrl": "https://takeuforward.org/data-structure/bst-iterator"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Two Sum In BST | Check if there exists a pair with Sum K",
+    "leetcodeUrl": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+    "videoUrl": "https://youtu.be/ssL3sHwPeb4",
+    "articleUrl": "https://takeuforward.org/data-structure/two-sum-in-bst-check-if-there-exists-a-pair-with-sum-k"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Correct BST with two nodes swapped",
+    "leetcodeUrl": "https://leetcode.com/problems/recover-binary-search-tree/",
+    "videoUrl": "https://youtu.be/ZWGW7FminDM",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/correct-bst-with-two-nodes-swapped?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Binary Search Trees [Concept and Problems]",
+    "subTopic": "Binary Search Trees [Concept and Problems]",
+    "problemName": "Largest BST in Binary Tree",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/",
+    "videoUrl": "https://youtu.be/X0oXMdtUDwo",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/largest-bst-in-binary-tree?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Introduction to Graph",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/3oI-34aPMWM",
+    "articleUrl": "https://takeuforward.org/data-structure/graph-representation-in-java"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Graph Representation | C++",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/3oI-34aPMWM",
+    "articleUrl": "https://takeuforward.org/graph/graph-representation-in-c/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Graph Representation | Java",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/3oI-34aPMWM",
+    "articleUrl": "https://takeuforward.org/data-structure/graph-representation-in-java"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Connected Components",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/connected-components"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Traversal Techniques",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Qzf1a--rhp8",
+    "articleUrl": "https://takeuforward.org/data-structure/depth-first-search-dfs/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "DFS",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/Qzf1a--rhp8",
+    "articleUrl": "https://takeuforward.org/data-structure/depth-first-search-dfs/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Number of provinces",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-provinces/#:~:text=A%20province%20is%20a%20group,the%20total%20number%20of%20provinces.",
+    "videoUrl": "https://youtu.be/ACzkVtewUYA",
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-provinces/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Connected Components Problem in Matrix",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/connected-components"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Rotten Oranges",
+    "leetcodeUrl": "https://leetcode.com/problems/rotting-oranges/",
+    "videoUrl": "https://www.youtube.com/watch?v=yf3oUhkvqA0",
+    "articleUrl": "https://takeuforward.org/data-structure/rotten-oranges-min-time-to-rot-all-oranges-bfs/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Flood fill algorithm",
+    "leetcodeUrl": "https://leetcode.com/problems/flood-fill/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/flood-fill-algorithm?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Cycle Detection in Undirected Graph (bfs)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/BPlrALf1LDU",
+    "articleUrl": "https://takeuforward.org/data-structure/detect-cycle-in-an-undirected-graph-using-bfs/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Detect a cycle in an undirected graph",
+    "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+    "videoUrl": "https://youtu.be/zQ3zgFypzX4",
+    "articleUrl": "https://takeuforward.org/data-structure/detect-cycle-in-an-undirected-graph-using-dfs/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Distance of nearest cell having one",
+    "leetcodeUrl": "https://leetcode.com/problems/01-matrix/",
+    "videoUrl": "https://youtu.be/edXdVwkYHF8",
+    "articleUrl": "https://takeuforward.org/graph/distance-of-nearest-cell-having-1/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Surrounded Regions",
+    "leetcodeUrl": "https://leetcode.com/problems/surrounded-regions/",
+    "videoUrl": "https://youtu.be/BtdgAys4yMk",
+    "articleUrl": "https://takeuforward.org/graph/surrounded-regions-replace-os-with-xs/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Number of enclaves",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-enclaves/",
+    "videoUrl": "https://youtu.be/rxKcepXQgU4",
+    "articleUrl": "https://takeuforward.org/graph/number-of-enclaves/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Word ladder I",
+    "leetcodeUrl": "https://leetcode.com/problems/word-ladder/",
+    "videoUrl": "https://youtu.be/tRPda0rcf8E",
+    "articleUrl": "https://takeuforward.org/graph/word-ladder-i-g-29/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Word ladder II",
+    "leetcodeUrl": "https://leetcode.com/problems/word-ladder-ii/",
+    "videoUrl": "https://youtu.be/AD4SFl7tu7I?si=EpcJQTWm2YeURvEG",
+    "articleUrl": "https://takeuforward.org/graph/g-30-word-ladder-ii/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Number of islands",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+    "videoUrl": "https://www.youtube.com/watch?v=muncqlKJrH0&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=8",
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-distinct-islands/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Bipartite Graph (DFS)",
+    "leetcodeUrl": "https://leetcode.com/problems/is-graph-bipartite/",
+    "videoUrl": "https://youtu.be/KG5YFfR0j8A",
+    "articleUrl": "https://takeuforward.org/graph/bipartite-graph-dfs-implementation/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Cycle Detection in Directed Graph (DFS)",
+    "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/discuss/293048/detecting-cycle-in-directed-graph-problem",
+    "videoUrl": "https://youtu.be/9twcmtQj4DU",
+    "articleUrl": "https://takeuforward.org/data-structure/detect-cycle-in-a-directed-graph-using-dfs-g-19/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Topo Sort",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/5lZ0iJMrUMk",
+    "articleUrl": "https://takeuforward.org/data-structure/topological-sort-algorithm-dfs-g-21/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Topological sort or Kahn's algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/5lZ0iJMrUMk",
+    "articleUrl": "https://takeuforward.org/data-structure/topological-sort-algorithm-dfs-g-21/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Detect a cycle in a directed graph",
+    "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+    "videoUrl": "https://www.youtube.com/watch?v=uzVUw90ZFIg&list=PLgUwDviBIf0rGEWe64KWas0Nryn7SCRWw&index=12",
+    "articleUrl": "https://takeuforward.org/data-structure/detect-a-cycle-in-directed-graph-topological-sort-kahns-algorithm-g-23/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Course Schedule I",
+    "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+    "videoUrl": "https://youtu.be/WAOfKpxYHR8",
+    "articleUrl": "https://takeuforward.org/data-structure/course-schedule-i-and-ii-pre-requisite-tasks-topological-sort-g-24/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Course Schedule II",
+    "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
+    "videoUrl": "https://youtu.be/WAOfKpxYHR8",
+    "articleUrl": "https://takeuforward.org/data-structure/course-schedule-i-and-ii-pre-requisite-tasks-topological-sort-g-24/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Find eventual safe states",
+    "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+    "videoUrl": "https://youtu.be/2gtg3VsDGyc",
+    "articleUrl": "https://takeuforward.org/data-structure/find-eventual-safe-states-bfs-topological-sort-g-25/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Alien Dictionary",
+    "leetcodeUrl": "https://leetcode.com/problems/alien-dictionary/solution/",
+    "videoUrl": "https://youtu.be/U3N_je7tWAs",
+    "articleUrl": "https://takeuforward.org/data-structure/alien-dictionary-topological-sort-g-26/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Shortest path in undirected graph with unit weights",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=C4gxoTaI71U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=28",
+    "articleUrl": "https://takeuforward.org/data-structure/shortest-path-in-undirected-graph-with-unit-distance-g-28/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Shortest path in DAG",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=ZUFQfFaU-8U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=27",
+    "articleUrl": "https://takeuforward.org/data-structure/shortest-path-in-directed-acyclic-graph-topological-sort-g-27/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Djisktra's Algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=rp1SMw7HSO8&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=35",
+    "articleUrl": "https://takeuforward.org/data-structure/dijkstras-algorithm-using-set-g-33/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Why priority Queue is used in Djisktra's Algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=rp1SMw7HSO8&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=35",
+    "articleUrl": "https://takeuforward.org/data-structure/dijkstras-algorithm-using-priority-queue-g-32/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Shortest Distance in a Binary Maze",
+    "leetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "videoUrl": "https://www.youtube.com/watch?v=U5Mw4eyUmw4&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=36",
+    "articleUrl": "https://takeuforward.org/data-structure/g-36-shortest-distance-in-a-binary-maze/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Path with minimum effort",
+    "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+    "videoUrl": "https://youtu.be/0ytpZyiZFhA",
+    "articleUrl": "https://takeuforward.org/data-structure/g-37-path-with-minimum-effort/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Cheapest flight within K stops",
+    "leetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+    "videoUrl": "https://youtu.be/9XybHVqTHcQ",
+    "articleUrl": "https://takeuforward.org/data-structure/g-38-cheapest-flights-within-k-stops/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Network Delay Time",
+    "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/network-delay-time"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Number of ways to arrive at destination",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+    "videoUrl": "https://youtu.be/_-0mx0SmYxA",
+    "articleUrl": "https://takeuforward.org/data-structure/g-40-number-of-ways-to-arrive-at-destination/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Minimum multiplications to reach end",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=_BvEJ3VIDWw&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=39",
+    "articleUrl": "https://takeuforward.org/graph/g-39-minimum-multiplications-to-reach-end/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Bellman Ford Algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/0vVofAhAYjc",
+    "articleUrl": "https://takeuforward.org/data-structure/bellman-ford-algorithm-g-41/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Floyd warshall algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=YbY8cVwWAvw&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=42",
+    "articleUrl": "https://takeuforward.org/data-structure/floyd-warshall-algorithm-g-42/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Find the city with the smallest number of neighbors",
+    "leetcodeUrl": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+    "videoUrl": "https://youtu.be/9XybHVqTHcQ",
+    "articleUrl": "https://takeuforward.org/data-structure/find-the-city-with-the-smallest-number-of-neighbours-at-a-threshold-distance-g-43/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "MST theory",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/ZSPjZuZWCME",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-spanning-tree-theory-g-44/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Prim's Algorithm",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/mJcZjjKzeqk",
+    "articleUrl": "https://takeuforward.org/data-structure/prims-algorithm-minimum-spanning-tree-c-and-java-g-45/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Disjoint Set",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/aBxjDBC4M1U",
+    "articleUrl": "https://takeuforward.org/data-structure/disjoint-set-union-by-rank-union-by-size-path-compression-g-46/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Find the MST weight",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/mJcZjjKzeqk",
+    "articleUrl": "https://takeuforward.org/data-structure/prims-algorithm-minimum-spanning-tree-c-and-java-g-45/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Number of operations to make network connected",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+    "videoUrl": "https://youtu.be/FYrl7iz9_ZU",
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-operations-to-make-network-connected-dsu-g-49/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Most stones removed with same row or column",
+    "leetcodeUrl": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+    "videoUrl": "https://youtu.be/OwMNX8SPavM",
+    "articleUrl": "https://takeuforward.org/data-structure/most-stones-removed-with-same-row-or-column-dsu-g-53/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Accounts merge",
+    "leetcodeUrl": "https://leetcode.com/problems/accounts-merge/",
+    "videoUrl": "https://youtu.be/FMwpt_aQOGw",
+    "articleUrl": "https://takeuforward.org/data-structure/accounts-merge-dsu-g-50/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Number of islands II",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-islands-ii/",
+    "videoUrl": "https://youtu.be/Rn6B-Q4SNyA",
+    "articleUrl": "https://takeuforward.org/graph/number-of-islands-ii-online-queries-dsu-g-51/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Making a large island",
+    "leetcodeUrl": "https://leetcode.com/problems/making-a-large-island/",
+    "videoUrl": "https://youtu.be/lgiz0Oup6gM",
+    "articleUrl": "https://takeuforward.org/data-structure/making-a-large-island-dsu-g-52/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Swim in Rising Water",
+    "leetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/swim-in-rising-water"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Bridges in graph",
+    "leetcodeUrl": "https://leetcode.com/problems/critical-connections-in-a-network/discuss/382385/find-bridges-in-a-graph",
+    "videoUrl": "https://youtu.be/qrAub5z8FeA",
+    "articleUrl": "https://takeuforward.org/graph/bridges-in-graph-using-tarjans-algorithm-of-time-in-and-low-time-g-55/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Articulation point in graph",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/j1QDfU21iZk",
+    "articleUrl": "https://takeuforward.org/data-structure/articulation-point-in-graph-g-56/"
+  },
+  {
+    "topic": "Graphs [Concepts & Problems]",
+    "subTopic": "Graphs [Concepts & Problems]",
+    "problemName": "Kosaraju's algorithm",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/discuss/766485/kosaraju-algorithm-on",
+    "videoUrl": "https://www.youtube.com/watch?v=V8qIqJxCioo&list=PLgUwDviBIf0rGEWe64KWas0Nryn7SCRWw&index=27",
+    "articleUrl": "https://takeuforward.org/graph/strongly-connected-components-kosarajus-algorithm-g-54/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Introduction to DP",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/tyB0ztf0DNY",
+    "articleUrl": "https://takeuforward.org/data-structure/dynamic-programming-introduction/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Climbing stairs",
+    "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+    "videoUrl": "https://youtu.be/mLfjzJsN8us",
+    "articleUrl": "https://takeuforward.org/data-structure/dynamic-programming-climbing-stairs/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Frog Jump",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=EgG3jsGoPvQ",
+    "articleUrl": "https://takeuforward.org/data-structure/dynamic-programming-frog-jump-dp-3/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Frog jump with K distances",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=Kmh3rhyEtB8",
+    "articleUrl": "https://takeuforward.org/data-structure/dynamic-programming-frog-jump-with-k-distances-dp-4/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Maximum sum of non adjacent elements",
+    "leetcodeUrl": "https://leetcode.com/problems/house-robber/",
+    "videoUrl": "https://www.youtube.com/watch?v=GrMBfJNk_NY",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-sum-of-non-adjacent-elements-dp-5/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "House robber",
+    "leetcodeUrl": "https://leetcode.com/problems/house-robber-ii/",
+    "videoUrl": "https://www.youtube.com/watch?v=3WaxQMELSkw",
+    "articleUrl": "https://takeuforward.org/data-structure/dynamic-programming-house-robber-dp-6/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Ninja's training",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=AE39gJYuRog",
+    "articleUrl": "https://takeuforward.org/data-structure/dynamic-programming-ninjas-training-dp-7/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Grid Unique Paths : DP on Grids (DP8)",
+    "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+    "videoUrl": "https://www.youtube.com/watch?v=sdE0A2Oxofw",
+    "articleUrl": "https://takeuforward.org/data-structure/grid-unique-paths-dp-on-grids-dp8/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Unique paths II",
+    "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+    "videoUrl": "https://www.youtube.com/watch?v=TmhpgXScLyY",
+    "articleUrl": "https://takeuforward.org/data-structure/grid-unique-paths-2-dp-9/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Minimum path sum in Grid (DP 10)",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+    "videoUrl": "https://www.youtube.com/watch?v=_rgTlyky1uQ",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-path-sum-in-a-grid-dp-10"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Triangle",
+    "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+    "videoUrl": "https://www.youtube.com/watch?v=SrP-PiLSYC0",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-path-sum-in-triangular-grid-dp-11/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Minimum Falling Path Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+    "videoUrl": "https://youtu.be/_rgTlyky1uQ",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-path-sum-in-a-grid-dp-10/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Ninja and his Friends",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=QGfn7JeXK54",
+    "articleUrl": "https://takeuforward.org/data-structure/3-d-dp-ninja-and-his-friends-dp-13/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Subset sum equal to target (DP- 14)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=fWX9xDmIzRI",
+    "articleUrl": "https://takeuforward.org/data-structure/subset-sum-equal-to-target-dp-14/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Partition equal subset sum",
+    "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "videoUrl": "https://www.youtube.com/watch?v=7win3dcgo3k",
+    "articleUrl": "https://takeuforward.org/data-structure/partition-equal-subset-sum-dp-15/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Partition a set into two subsets with minimum absolute sum difference",
+    "leetcodeUrl": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/",
+    "videoUrl": "https://www.youtube.com/watch?v=GS_OqZb2CWc",
+    "articleUrl": "https://takeuforward.org/data-structure/partition-set-into-2-subsets-with-min-absolute-sum-diff-dp-16/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Count subsets with sum K",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=ZHyb-A2Mte4",
+    "articleUrl": "https://takeuforward.org/data-structure/count-subsets-with-sum-k-dp-17/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Count partitions with given difference",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=zoilQD1kYSg",
+    "articleUrl": "https://takeuforward.org/data-structure/count-partitions-with-given-difference-dp-18/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Assign Cookies",
+    "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+    "videoUrl": "https://youtu.be/DIX2p7vb9co?si=GofAIDimue-Av0Fi",
+    "articleUrl": "https://takeuforward.org/data-structure/assign-cookies"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Minimum Coins (DP - 20)",
+    "leetcodeUrl": "https://leetcode.com/problems/coin-change/",
+    "videoUrl": "https://www.youtube.com/watch?v=myPeWb3Y68A",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-coins-dp-20/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Target sum",
+    "leetcodeUrl": "https://leetcode.com/problems/target-sum/",
+    "videoUrl": "https://www.youtube.com/watch?v=b3GD8263-PQ",
+    "articleUrl": "https://takeuforward.org/data-structure/target-sum-dp-21/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Coin Change 2 (DP - 22)",
+    "leetcodeUrl": "https://leetcode.com/problems/coin-change-2/",
+    "videoUrl": "https://www.youtube.com/watch?v=HgyouUi11zk",
+    "articleUrl": "https://takeuforward.org/data-structure/coin-change-2-dp-22/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Unbounded knapsack",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/OgvOZ6OrJoY",
+    "articleUrl": "https://takeuforward.org/data-structure/unbounded-knapsack-dp-23/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Rod Cutting Problem | (DP - 24)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/mO8XpGoJwuo",
+    "articleUrl": "https://takeuforward.org/data-structure/rod-cutting-problem-dp-24/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest common subsequence",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/-zI4mrF2Pb4",
+    "articleUrl": "https://takeuforward.org/data-structure/print-longest-common-subsequence-dp-26/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Print Longest Common Subsequence | (DP - 26)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/-zI4mrF2Pb4",
+    "articleUrl": "https://takeuforward.org/data-structure/print-longest-common-subsequence-dp-26/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest common substring",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/_wP9mWNPL5w",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-common-substring-dp-27/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest palindromic subsequence",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+    "videoUrl": "https://youtu.be/6i_T5kkfv4A",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-palindromic-subsequence-dp-28/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Minimum insertions to make string palindrome | DP-29",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+    "videoUrl": "https://www.youtube.com/watch?v=xPBLEj41rFU",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-insertions-to-make-string-palindrome-dp-29/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Minimum insertions or deletions to convert string A to B",
+    "leetcodeUrl": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+    "videoUrl": "https://www.youtube.com/watch?v=yMnH0jrir0Q",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-insertions-deletions-to-convert-string-dp-30/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Shortest common supersequence",
+    "leetcodeUrl": "https://leetcode.com/problems/shortest-common-supersequence/",
+    "videoUrl": "https://youtu.be/xElxAuBcvsU",
+    "articleUrl": "https://takeuforward.org/data-structure/shortest-common-supersequence-dp-31/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Distinct subsequences",
+    "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/",
+    "videoUrl": "https://youtu.be/nVG7eTiD2bY",
+    "articleUrl": "https://takeuforward.org/data-structure/distinct-subsequences-dp-32/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Edit distance",
+    "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
+    "videoUrl": "https://youtu.be/fJaKO8FbDdo",
+    "articleUrl": "https://takeuforward.org/data-structure/edit-distance-dp-33/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Wildcard matching",
+    "leetcodeUrl": "https://leetcode.com/problems/wildcard-matching/",
+    "videoUrl": "https://youtu.be/ZmlQ3vgAOMo",
+    "articleUrl": "https://takeuforward.org/data-structure/wildcard-matching-dp-34/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Best time to buy and sell stock",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "videoUrl": "https://youtu.be/excAOvwF_Wk",
+    "articleUrl": "https://takeuforward.org/data-structure/stock-buy-and-sell/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Best time to buy and sell stock II",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+    "videoUrl": "https://youtu.be/nGJmxkUJQGs",
+    "articleUrl": "https://takeuforward.org/data-structure/buy-and-sell-stock-ii-dp-36/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Best time to buy and sell stock III",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/description/",
+    "videoUrl": "https://youtu.be/-uQGzhYj8BQ",
+    "articleUrl": "https://takeuforward.org/data-structure/buy-and-sell-stock-iii-dp-37/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Best time to buy and sell stock IV",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+    "videoUrl": "https://youtu.be/IV1dHbk5CDc",
+    "articleUrl": "https://takeuforward.org/data-structure/buy-and-sell-stock-iv-dp-38/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Best Time to Buy and Sell Stock with Cooldown",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+    "videoUrl": "https://youtu.be/IGIe46xw3YY",
+    "articleUrl": "https://takeuforward.org/data-structure/buy-and-sell-stocks-with-cooldown-dp-39/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Best time to buy and sell stock with transaction fees",
+    "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+    "videoUrl": "https://youtu.be/k4eK-vEmnKg",
+    "articleUrl": "https://takeuforward.org/data-structure/buy-and-sell-stocks-with-transaction-fees-dp-40/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest Increasing Subsequence",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/on2hvxBXJH4",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-increasing-subsequence-binary-search-dp-43/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Print Longest Increasing Subsequence",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/IFfYfonAFGc",
+    "articleUrl": "https://takeuforward.org/data-structure/printing-longest-increasing-subsequence-dp-42/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest Increasing Subsequence |(DP-43)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/on2hvxBXJH4",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-increasing-subsequence-binary-search-dp-43/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Largest Divisible Subset",
+    "leetcodeUrl": "https://leetcode.com/problems/largest-divisible-subset/",
+    "videoUrl": "https://youtu.be/gDuZwBW9VvM",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-divisible-subset-dp-44/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest String Chain",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-string-chain/",
+    "videoUrl": "https://youtu.be/YY8iBaYcc4g",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-string-chain-dp-45/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Longest Bitonic Subsequence",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/y4vN0WNdrlg",
+    "articleUrl": "https://takeuforward.org/data-structure/longest-bitonic-subsequence-dp-46/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Number of Longest Increasing Subsequences",
+    "leetcodeUrl": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+    "videoUrl": "https://youtu.be/cKVl1TFdNXg",
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-longest-increasing-subsequences-dp-47/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Matrix chain multiplication",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/vRVfmbCFW7Y",
+    "articleUrl": "https://takeuforward.org/dynamic-programming/matrix-chain-multiplication-dp-48/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Matrix Chain Multiplication | Bottom-Up|(DP-49)",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/pDCXsbAw5Cg",
+    "articleUrl": "https://takeuforward.org/data-structure/matrix-chain-multiplication-tabulation-method-dp-49/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Minimum cost to cut the stick",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+    "videoUrl": "https://youtu.be/xwomavsC86c",
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-cost-to-cut-the-stick-dp-50/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Burst balloons",
+    "leetcodeUrl": "https://leetcode.com/problems/burst-balloons/",
+    "videoUrl": "https://youtu.be/Yz4LlDSlkns",
+    "articleUrl": "https://takeuforward.org/data-structure/burst-balloons-partition-dp-dp-51/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Different Ways to Evaluate a Boolean Expression",
+    "leetcodeUrl": "https://leetcode.com/problems/parsing-a-boolean-expression/",
+    "videoUrl": "https://youtu.be/MM7fXopgyjw",
+    "articleUrl": "https://takeuforward.org/data-structure/evaluate-boolean-expression-to-true-partition-dp-dp-52/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Palindrome partitioning II",
+    "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+    "videoUrl": "https://youtu.be/_H8V5hJUGd0",
+    "articleUrl": "https://takeuforward.org/data-structure/palindrome-partitioning-ii-front-partition-dp-53/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Partition Array for Maximum Sum",
+    "leetcodeUrl": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+    "videoUrl": "https://youtu.be/PhWWJmaKfMc",
+    "articleUrl": "https://takeuforward.org/data-structure/partition-array-for-maximum-sum-front-partition-dp-54/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Maximum Rectangle Area with all 1's|(DP-55)",
+    "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+    "videoUrl": "https://youtu.be/tOylVCugy9k",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-rectangle-area-with-all-1s-dp-on-rectangles-dp-55/"
+  },
+  {
+    "topic": "Dynamic Programming [Patterns and Problems]",
+    "subTopic": "Dynamic Programming [Patterns and Problems]",
+    "problemName": "Count Square Submatrices with All Ones|(DP-56)",
+    "leetcodeUrl": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+    "videoUrl": "https://youtu.be/auS1fynpnjo",
+    "articleUrl": "https://takeuforward.org/data-structure/count-square-submatrices-with-all-1s-dp-on-rectangles-dp-56/"
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Trie Implementation and Operations",
+    "leetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+    "videoUrl": "https://www.youtube.com/watch?v=dBGUmUQhjaM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp",
+    "articleUrl": "https://takeuforward.org/data-structure/implement-trie-1/"
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Trie Implementation and Advanced Operations",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/implement-trie-ii/"
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Longest Word with All Prefixes",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=AWnBa91lThI&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=3",
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/longest-word-with-all-prefixes?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Number of distinct substrings in a string",
+    "leetcodeUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=RV0QeTyHZxo&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=4",
+    "articleUrl": "https://takeuforward.org/data-structure/number-of-distinct-substrings-in-a-string-using-trie/"
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Bit PreRequisites for TRIE Problems",
+    "leetcodeUrl": null,
+    "videoUrl": "https://youtu.be/5iyuU4hQFrw",
+    "articleUrl": null
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Maximum XOR of two numbers in an array",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+    "videoUrl": "https://www.youtube.com/watch?v=EIhAwfHubE8&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=6",
+    "articleUrl": "https://takeuforward.org/data-structure/maximum-xor-of-two-numbers-in-an-array/"
+  },
+  {
+    "topic": "Tries",
+    "subTopic": "Tries",
+    "problemName": "Maximum Xor with an element from an array",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+    "videoUrl": "https://www.youtube.com/watch?v=Q8LhG9Pi5KM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=7",
+    "articleUrl": "https://takeuforward.org/trie/maximum-xor-queries-trie/"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Minimum number of bracket reversals to make an expression balanced",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/minimum-number-of-bracket-reversals-needed-to-make-an-expression-balanced"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Count and say",
+    "leetcodeUrl": "https://leetcode.com/problems/count-and-say/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/count-and-say"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Hashing In Strings | Theory",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/hashing-in-strings"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Rabin Karp Algorithm",
+    "leetcodeUrl": "https://leetcode.com/problems/repeated-string-match/discuss/416144/Rabin-Karp-algorithm-C%2B%2B-implementation",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/rabin-karp-algorithm?source=strivers-a2z-dsa-track"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Z function",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": null
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "KMP Algorithm or LPS array",
+    "leetcodeUrl": "https://leetcode.com/problems/implement-strstr/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/kmp-algorithm-or-lps-array"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Shortest Palindrome",
+    "leetcodeUrl": null,
+    "videoUrl": null,
+    "articleUrl": null
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Longest happy prefix",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-happy-prefix/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/data-structure/longest-happy-prefix"
+  },
+  {
+    "topic": "Strings",
+    "subTopic": "Strings",
+    "problemName": "Count Palindromic Subsequences",
+    "leetcodeUrl": "https://leetcode.com/problems/palindromic-substrings/",
+    "videoUrl": null,
+    "articleUrl": "https://takeuforward.org/plus/dsa/problems/count-palindromic-subsequences?source=strivers-a2z-dsa-track"
+  }
+]

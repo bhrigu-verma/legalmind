@@ -1,0 +1,81 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data (large files, models)
+data/raw/
+data/processed/
+data/models/
+data/regulations/
+*.pt
+*.bin
+*.onnx
+*.safetensors
+*.gguf
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+coverage/
+
+# Alembic
+apps/api/migrations/versions/*.py
+!apps/api/migrations/versions/.gitkeep
+
+# MinIO data
+minio_data/
+
+# Neo4j data
+neo4j_data/
+
+# Qdrant data
+qdrant_data/
+
+# PostgreSQL data
+pg_data/
+
+# Redis data
+redis_data/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+.github/workflows

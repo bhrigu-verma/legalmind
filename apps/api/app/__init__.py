@@ -1,0 +1,1 @@
+"""LegalMind API application package."""
